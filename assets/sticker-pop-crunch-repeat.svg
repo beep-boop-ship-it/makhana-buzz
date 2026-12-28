@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">Pop. Crunch. Repeat. starburst sticker</title>
+  <desc id="desc">A mustard scalloped die-cut seal reading Pop. Crunch. Repeat. with cream vinyl border.</desc>
+  <!-- Smooth 16-lobe scalloped starburst -->
+  <defs>
+    <path id="burst" d="M110 14c7 0 11 10 17 12s16-5 22-2 6 14 11 18 17 1 21 6 1 15 5 21 15 7 17 14-5 14-3 21 11 12 10 19-9 11-10 18 7 15 3 21-13 6-17 12 1 16-4 21-15 0-21 4-6 15-12 17-14-6-21-5-11 12-18 12-12-10-18-11-15 7-21 4-6-13-12-17-16 0-21-5 0-15-4-21-15-6-17-12 6-14 5-21-12-11-12-18 10-12 11-18-7-15-4-21 14-6 17-12 0-16 5-21 15 0 21-4 6-15 12-17 14 6 21 5 11-12 18-12Z"/>
+  </defs>
+  <!-- Outer vinyl cream die-cut edge -->
+  <use href="#burst" fill="#fffcf4" stroke="#fffcf4" stroke-width="18" stroke-linejoin="round"/>
+  <!-- Mustard seal fill + black ink outline -->
+  <use href="#burst" fill="#d8a329" stroke="#1b1814" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Delicate inner dotted stamp ring -->
+  <circle cx="110" cy="110" r="80" fill="none" stroke="#1b1814" stroke-width="1.8" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <!-- Generously padded stacked copy -->
+  <text x="110" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2.4" fill="#1b1814">FOXNUTS</text>
+  <text x="110" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" letter-spacing="-0.5" fill="#1b1814">POP.</text>
+  <text x="110" y="132" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" font-weight="700" fill="#1b1814">Crunch.</text>
+  <text x="110" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="0.2" fill="#1b1814">REPEAT.</text>
+  <path d="M88 168h44" stroke="#1b1814" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="110" y="181" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" fill="#1b1814">250 G</text>
+</svg>

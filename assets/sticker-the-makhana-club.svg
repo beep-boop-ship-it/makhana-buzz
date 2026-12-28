@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 156" role="img" aria-labelledby="title desc">
+  <title id="title">The Makhana Club badge sticker</title>
+  <desc id="desc">An oval cream pantry-style sticker reading The Makhana Club with mini foxnut puffs.</desc>
+  <!-- Vinyl die-cut backing -->
+  <rect x="14" y="14" width="232" height="128" rx="64" fill="#fffcf4" stroke="#fffcf4" stroke-width="14"/>
+  <!-- Main pill badge -->
+  <rect x="14" y="14" width="232" height="128" rx="64" fill="#fffcf4" stroke="#1b1814" stroke-width="3.5"/>
+  <!-- Inner dashed mustard ring -->
+  <rect x="24" y="24" width="212" height="108" rx="54" fill="none" stroke="#d8a329" stroke-width="2.2" stroke-dasharray="3 6" stroke-linecap="round"/>
+  <text x="130" y="51" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="2.6" fill="#1b1814">THE OFFICIAL</text>
+  <text x="130" y="84" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="-0.4" fill="#1b1814">Makhana</text>
+  <text x="130" y="109" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#b7821b">club</text>
+  <!-- Left & right mini puffs kept cleanly clear of text -->
+  <g fill="#f0d37f" stroke="#1b1814" stroke-width="2" stroke-linejoin="round">
+    <path d="M51 94c-5-1-8-6-5-11 3-4 9-3 11 2 1-5 7-7 10-2 3 5 0 9-4 10 6-2 9 3 7 7-3 5-9 4-13 2-3 3-8 2-9-1 0-2 1-4 3-7Z"/>
+    <path d="M201 94c-5-1-8-6-5-11 3-4 9-3 11 2 1-5 7-7 10-2 3 5 0 9-4 10 6-2 9 3 7 7-3 5-9 4-13 2-3 3-8 2-9-1 0-2 1-4 3-7Z"/>
+  </g>
+  <text x="130" y="125" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="2.1" fill="#1b1814">INDIA · EST.</text>
+</svg>

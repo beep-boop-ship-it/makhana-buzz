@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 128" role="img" aria-labelledby="title desc">
+  <title id="title">1 ingredient whole foxnuts sticker</title>
+  <desc id="desc">A mustard oval die-cut sticker reading 1 Ingredient, just whole foxnuts.</desc>
+  <!-- Vinyl cream outer edge -->
+  <rect x="14" y="14" width="212" height="100" rx="50" fill="#fffcf4" stroke="#fffcf4" stroke-width="16"/>
+  <!-- Mustard oval fill + black ink outline -->
+  <rect x="14" y="14" width="212" height="100" rx="50" fill="#d8a329" stroke="#1b1814" stroke-width="3.2"/>
+  <rect x="23" y="23" width="194" height="82" rx="41" fill="none" stroke="#1b1814" stroke-width="1.5" stroke-dasharray="3 5"/>
+  <!-- Clean left circle stamp "1" -->
+  <circle cx="62" cy="64" r="24" fill="#fffcf4" stroke="#1b1814" stroke-width="2.6"/>
+  <text x="62" y="75" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#1b1814">1</text>
+  <!-- Right copy -->
+  <text x="146" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#1b1814">INGREDIENT</text>
+  <text x="146" y="81" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#1b1814">just foxnuts</text>
+</svg>

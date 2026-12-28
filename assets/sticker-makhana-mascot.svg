@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">Makhana Puff mascot sticker</title>
+  <desc id="desc">A cheerful die-cut popped foxnut mascot waving with toasted seed markings and a little leaf tuft.</desc>
+  <!-- Outer vinyl die-cut cream silhouette -->
+  <g stroke="#fffcf4" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" fill="#fffcf4">
+    <path d="M110 38c14-14 38-10 43 9 20-8 38 11 28 31 19 10 18 39-3 48 12 19-4 42-26 36-5 20-30 27-44 12-15 16-40 8-43-13-22 5-37-18-24-37-20-10-20-39 0-48-9-21 10-39 30-30 7-18 28-21 39-8Z"/>
+    <path d="M107 40c-2-14 6-24 16-24 2 11-5 22-16 24Z"/>
+    <path d="M51 112c-16-4-25-18-22-30"/>
+    <path d="M168 114c15 5 24 15 24 26"/>
+    <path d="M88 171c-2 14-8 22-15 24"/>
+    <path d="M132 171c4 13 11 21 19 22"/>
+  </g>
+  <!-- Subtle dark die-cut trim line -->
+  <g stroke="#1b1814" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M110 38c14-14 38-10 43 9 20-8 38 11 28 31 19 10 18 39-3 48 12 19-4 42-26 36-5 20-30 27-44 12-15 16-40 8-43-13-22 5-37-18-24-37-20-10-20-39 0-48-9-21 10-39 30-30 7-18 28-21 39-8Z" fill="#fffcf4"/>
+  </g>
+  <!-- Mustard top tuft / lotus cap -->
+  <path d="M107 41c-3-14 5-25 16-25 2 12-5 22-16 25Z" fill="#d8a329" stroke="#1b1814" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M98 41c-8-8-10-18-4-22 7 3 10 12 8 22Z" fill="#d8a329" stroke="#1b1814" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Natural toasted foxnut shell crease marks -->
+  <path d="M77 65c8 2 13 8 12 16" fill="none" stroke="#c89220" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M148 63c-7 3-11 9-10 16" fill="none" stroke="#c89220" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M68 142c5-6 11-9 17-8" fill="none" stroke="#c89220" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="112" cy="54" rx="11" ry="4.5" fill="#d8a329" opacity=".65"/>
+  <!-- Playful waving arms & happy feet -->
+  <path d="M51 114c-16-4-24-16-21-28" fill="none" stroke="#1b1814" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="30" cy="84" r="5" fill="#fffcf4" stroke="#1b1814" stroke-width="3"/>
+  <path d="M168 116c14 5 22 14 22 25" fill="none" stroke="#1b1814" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="190" cy="143" r="5" fill="#fffcf4" stroke="#1b1814" stroke-width="3"/>
+  <path d="M88 171c-2 13-7 20-14 22" fill="none" stroke="#1b1814" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 171c3 12 9 19 16 20" fill="none" stroke="#1b1814" stroke-width="4" stroke-linecap="round"/>
+  <!-- Cheeks -->
+  <ellipse cx="77" cy="119" rx="8.5" ry="5" fill="#ecc96e"/>
+  <ellipse cx="143" cy="119" rx="8.5" ry="5" fill="#ecc96e"/>
+  <!-- Eyes -->
+  <ellipse cx="92" cy="105" rx="5.5" ry="7" fill="#1b1814"/>
+  <circle cx="94" cy="102.5" r="2" fill="#fffcf4"/>
+  <ellipse cx="128" cy="105" rx="5.5" ry="7" fill="#1b1814"/>
+  <circle cx="130" cy="102.5" r="2" fill="#fffcf4"/>
+  <!-- Happy grin -->
+  <path d="M97 119c4 11 22 11 26 0" fill="#d8a329" stroke="#1b1814" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tiny pop motion ticks -->
+  <path d="M22 65l-7-6M35 55l-3-9" stroke="#1b1814" stroke-width="3" stroke-linecap="round"/>
+  <path d="M180 56l7-7M191 71l9-2" stroke="#d8a329" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

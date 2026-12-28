@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 120" role="img" aria-labelledby="title desc">
+  <title id="title">Popped makhana puff sticker</title>
+  <desc id="desc">Small hand-drawn popped foxnut with warm toasted crease lines and motion ticks.</desc>
+  <!-- Cream vinyl die-cut backing -->
+  <path d="M62 24c10-10 26-7 28 7 14-5 24 8 17 21 12 8 11 26-3 31 6 14-6 27-20 22-6 13-24 14-31 2-14 5-27-8-22-22-13-7-13-26 1-33-5-14 8-26 22-19 1-4 4-7 8-9Z" fill="#fffcf4" stroke="#fffcf4" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Puff body -->
+  <path d="M62 24c10-10 26-7 28 7 14-5 24 8 17 21 12 8 11 26-3 31 6 14-6 27-20 22-6 13-24 14-31 2-14 5-27-8-22-22-13-7-13-26 1-33-5-14 8-26 22-19 1-4 4-7 8-9Z" fill="#fffcf4" stroke="#1b1814" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Toasted shell grooves & seed speckles -->
+  <path d="M47 46c7 2 11 8 10 16" fill="none" stroke="#d8a329" stroke-width="4" stroke-linecap="round"/>
+  <path d="M84 44c-6 3-10 9-9 16" fill="none" stroke="#1b1814" stroke-width="3" stroke-linecap="round"/>
+  <path d="M55 81c6-4 13-4 19 0" fill="none" stroke="#d8a329" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="67" cy="40" r="2.6" fill="#d8a329"/>
+  <circle cx="44" cy="70" r="2.2" fill="#1b1814"/>
+  <circle cx="88" cy="72" r="2.3" fill="#d8a329"/>
+  <!-- Playful pop ticks -->
+  <path d="M107 24l9-7M113 38l11-1" stroke="#1b1814" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 25l-8-8" stroke="#d8a329" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

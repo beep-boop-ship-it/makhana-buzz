@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-labelledby="title desc">
+  <title id="title">Makhana Buzz die-cut logo sticker</title>
+  <desc id="desc">Cream die-cut vinyl sticker with a golden lotus petal crown, MB monogram and Makhana Buzz wordmark.</desc>
+  <!-- Generous rounded-badge die-cut silhouette so no text ever clips -->
+  <rect x="16" y="16" width="208" height="168" rx="42" fill="#fffcf4" stroke="#fffcf4" stroke-width="14"/>
+  <rect x="16" y="16" width="208" height="168" rx="42" fill="#fffcf4" stroke="#1b1814" stroke-width="3.5"/>
+  <!-- Lotus crown echoing the actual product pouch -->
+  <g fill="#d8a329" stroke="#1b1814" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M120 35c10 14 14 28 0 42-14-14-10-28 0-42Z"/>
+    <path d="M120 77c-22-4-36-16-40-31 18 1 33 12 40 31Z"/>
+    <path d="M120 77c22-4 36-16 40-31-18 1-33 12-40 31Z"/>
+    <path d="M120 82c-28 3-45-3-54-16 18-5 38 1 54 16Z"/>
+    <path d="M120 82c28 3 45-3 54-16-18-5-38 1-54 16Z"/>
+  </g>
+  <!-- Bold MB monogram -->
+  <text x="120" y="114" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" letter-spacing="-2" fill="#1b1814">MB</text>
+  <path d="M62 126h116" stroke="#d8a329" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="120" y="147" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.6" fill="#1b1814">MAKHANA BUZZ</text>
+  <text x="120" y="165" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1.6" fill="#766f62">RICH SNACK. RICH HEALTH.</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 120" role="img" aria-labelledby="title desc">
+  <title id="title">Goodness in every bite sticker</title>
+  <desc id="desc">Mustard ticket-shaped die-cut sticker with Goodness in every bite lettering and a small foxnut puff.</desc>
+  <!-- Ticket outline with cream vinyl rim -->
+  <path d="M24 14h212a14 14 0 0 0 12 14v64a14 14 0 0 0-12 14H24a14 14 0 0 0-12-14V28a14 14 0 0 0 12-14Z" fill="#fffcf4" stroke="#fffcf4" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M24 14h212a14 14 0 0 0 12 14v64a14 14 0 0 0-12 14H24a14 14 0 0 0-12-14V28a14 14 0 0 0 12-14Z" fill="#d8a329" stroke="#1b1814" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M30 23h200a10 10 0 0 0 9 9v56a10 10 0 0 0-9 9H30a10 10 0 0 0-9-9V32a10 10 0 0 0 9-9Z" fill="none" stroke="#1b1814" stroke-width="1.4" stroke-dasharray="3 5"/>
+  <text x="110" y="49" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#1b1814">GOODNESS IN</text>
+  <text x="110" y="81" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-style="italic" font-weight="700" fill="#1b1814">every bite</text>
+  <!-- Clean popped puff illustration tucked on right -->
+  <g transform="translate(186,34)">
+    <path d="M25 8c6-5 15-3 16 5 8-3 14 5 10 12 7 5 6 15-2 18 3 8-4 15-12 12-4 7-14 8-18 1-8 3-15-5-12-13-7-4-7-15 1-19-3-8 4-15 12-11 1-2 3-4 5-5Z" fill="#fffcf4" stroke="#1b1814" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M18 22c4 2 6 5 5 10" fill="none" stroke="#d8a329" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M37 21c-3 2-5 5-4 9" fill="none" stroke="#1b1814" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
